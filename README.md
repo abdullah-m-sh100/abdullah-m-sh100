@@ -15,6 +15,7 @@ I'm Abdullah, a full-stack developer. I bring the interface, back end and databa
 ## Selected work
 
 <p align="center">
+  <a href="https://github.com/abdullah-m-sh100/barberflow"><img src="./assets/project-barberflow.svg" width="408" alt="BarberFlow: full-stack barbershop booking with live slots and an admin dashboard"></a>
   <a href="https://abdullahdev-dusky.vercel.app/work/nervu-ai"><img src="./assets/project-nervu-ai.svg" width="408" alt="Nervu.AI: voice-based job interview practice with structured AI feedback"></a>
   <a href="https://abdullahdev-dusky.vercel.app/work/smartspend"><img src="./assets/project-smartspend.svg" width="408" alt="SmartSpend: bilingual dashboard for tracking income, expenses and balances"></a>
   <a href="https://nesto-burgers.vercel.app"><img src="./assets/project-nesto-burgers.svg" width="408" alt="Nesto Burgers: bilingual restaurant site with a menu, cart and WhatsApp ordering"></a>

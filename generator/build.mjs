@@ -215,7 +215,16 @@ const tables = [84, 200, 316].map((x, t) => {
     `<ellipse cx="${x}" cy="73" rx="17" ry="8.500" fill="${C.text}"/><ellipse cx="${x}" cy="73" rx="10" ry="5" fill="${C.soft}"/>` + stool(-34, 27, 2) + stool(34, 27, 3);
 }).join("");
 
+const pole = (() => { // barber's pole: stripes slide up inside a lit cylinder
+  const stripes = Array.from({ length: 8 }, (_, i) => `<path d="M166 ${8 + i * 30}q34 26 68-10v14q-34 36-68 10z" fill="${i % 2 ? C.accent : D.muted}"/>`).join("");
+  return `<ellipse cx="200" cy="150" rx="74" ry="15" fill="#060A12" fill-opacity=".55"/>` + disk(200, 148, 44, 8, C.border, D.slate, 0.3) + disk(200, 138, 37, 10, C.accent, D.copper, 0.3) +
+    `<clipPath id="pc"><path d="M172 46h56v80a28 8 0 0 1-56 0z"/></clipPath><g clip-path="url(#pc)"><path d="M172 40h56v100h-56z" fill="${C.text}"/><g class="po">${stripes}</g><path d="M172 40h10v100h-10zM218 40h10v100h-10z" fill="${C.bg}" fill-opacity=".35"/><path d="M188 40h7v100h-7z" fill="#fff" fill-opacity=".3"/></g>` +
+    disk(200, 48, 37, 10, C.accent, D.copper, 0.3) + `<circle class="gb" cx="200" cy="25" r="15" fill="${C.soft}"/><circle cx="195" cy="20" r="4" fill="${C.text}" fill-opacity=".6"/>`;
+})();
+
 const projects = [
+  ["barberflow", "BarberFlow", "Full-stack barbershop booking with live slots and an admin dashboard.", "Next.js · Express · MongoDB",
+    `.po{animation:po 3.200s linear infinite}@keyframes po{to{transform:translateY(-60px)}}.gb{animation:gb 3.200s ease-in-out infinite alternate}@keyframes gb{from{opacity:.7}to{opacity:1}}`, pole],
   ["nervu-ai", "Nervu.AI", "Voice-based job interview practice with structured AI feedback.", "React · Laravel",
     `.c{animation:c 1.500s ease-in-out infinite alternate}@keyframes c{from{transform:translateY(var(--h))}to{transform:none}}`,
     `<clipPath id="k"><path d="M-12.500-120V0L0 6.300 12.500 0V-120z"/></clipPath>${voice}`],
