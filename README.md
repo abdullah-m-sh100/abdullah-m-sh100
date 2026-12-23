@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://abdullahdev-dusky.vercel.app/"><img src="./assets/button-portfolio.svg" height="50" alt="View my portfolio"></a>
-  <a href="https://www.linkedin.com/in/abdullah-abu-shamla/"><img src="./assets/button-linkedin.svg" height="50" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/abdullahabushamla/"><img src="./assets/button-linkedin.svg" height="50" alt="LinkedIn"></a>
   <a href="mailto:abdullah.abu.shamla@gmail.com"><img src="./assets/button-email.svg" height="50" alt="Email me"></a>
   <a href="https://x.com/Abdullah_sh_100"><img src="./assets/button-x.svg" height="50" alt="X"></a>
 </p>
